@@ -1,4 +1,4 @@
-# Timely for Linux — Native Debian Package, Desktop Timer & Stopwatch
+# Timely for Linux Desktop Timer & Stopwatch
 
 **Timely is a lightweight Linux desktop countdown timer and stopwatch** with a floating, always-on-top GTK window. Install it once as a normal system application, then launch it from your desktop Applications menu or by typing `timely` in Terminal.
 
