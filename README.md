@@ -8,7 +8,7 @@ This is the official public download hub for Timely Linux releases. The applicat
 
 The planned public release is a native **Debian package (`.deb`) for 64-bit x86 Linux (amd64)**.
 
-The package build is being validated before publication. **No public `.deb` release is available yet.** The tested package and its SHA-256 checksum will be attached to the [Timely Releases page](https://github.com/aneesulrehman165/timely-timer-downloads/releases) when the first release is published.
+The first compiled Linux amd64 Debian package has been built and passed automated APT installation and desktop-launch tests. **The public GitHub Release upload is still pending**, so there is not yet a public release asset to download. The `.deb` package and its SHA-256 checksum will be attached to the [Timely Releases page](https://github.com/aneesulrehman165/timely-timer-downloads/releases) when the first release is published.
 
 Windows and macOS packages are not part of the current release scope.
 
