@@ -6,9 +6,7 @@ This is the **official public download hub** for Timely Linux releases. The appl
 
 ## Download Timely for Linux
 
-**Linux x86_64 AppImage builds will be published on the [Timely Releases page](https://github.com/aneesulrehman165/timely-timer-downloads/releases).**
-
-The first packaged Linux release is being built and tested. **There is no downloadable AppImage release yet.** Windows and macOS packages are not part of the current release scope.
+**The first Linux x86_64 AppImage has been built and passed an automated launch smoke test.** It is ready for publication; the public GitHub Release is still pending. Once published, the package and its SHA-256 checksum will appear on the [Timely Releases page](https://github.com/aneesulrehman165/timely-timer-downloads/releases). Windows and macOS packages are not part of the current release scope.
 
 When a release is available, download:
 
