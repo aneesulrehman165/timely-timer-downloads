@@ -41,7 +41,7 @@ with open(sys.argv[1], "r", encoding="utf-8") as stream:
     release = json.load(stream)
 
 assets = release.get("assets", [])
-pattern = re.compile(r"^timely_[0-9]+\\.[0-9]+\\.[0-9]+_amd64\\.deb$")
+pattern = re.compile(r"^timely_[0-9]+\.[0-9]+\.[0-9]+_amd64\.deb$")
 package = next((a for a in assets if pattern.match(a.get("name", ""))), None)
 checksums = next((a for a in assets if a.get("name") == "SHA256SUMS.txt"), None)
 
